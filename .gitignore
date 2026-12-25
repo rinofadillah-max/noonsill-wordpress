@@ -1,0 +1,10 @@
+# Never commit site data or keys
+*.sql
+*.sql.*
+*.zip
+*.wpress
+wp-config.php
+.env*
+node_modules/
+.DS_Store
+Thumbs.db
