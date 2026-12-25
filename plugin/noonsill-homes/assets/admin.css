@@ -1,0 +1,14 @@
+.nn-row{display:flex;flex-wrap:wrap;gap:12px 20px}
+.nn-row label,.nn-preview label{display:block}
+.nn-row input,.nn-row select{display:block;max-width:150px}
+.nn-preview{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:end;padding-bottom:12px}
+.nn-preview__plan{flex:0 0 100%}
+.nn-preview__plan svg{display:block;width:min(100%,560px);height:auto}
+.nn-table input,.nn-table select{width:100%;max-width:none}
+.nn-table+.button{margin-top:8px}
+.nn-editor h4{margin:20px 0 6px}
+.nn-editor details{margin-top:20px}
+.nn-plan .w{fill:#33203f}.nn-plan .f{fill:#dacddf}.nn-plan .s{fill:#ffc145}.nn-plan .g{fill:#fff}
+.nn-plan .l,.nn-plan .fur path{fill:none;stroke:#a48baf;stroke-width:1;vector-effect:non-scaling-stroke}
+.nn-plan .fur{display:none}.nn-plan text{fill:#33203f}
+.nn-table td:nth-child(2) select{min-width:118px}
