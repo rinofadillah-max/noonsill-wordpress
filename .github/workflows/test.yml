@@ -1,0 +1,14 @@
+name: Tests
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  sun:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: find plugin theme tests -name '*.php' -print0 | xargs -0 -n1 php -l
+      - run: node --test tests/sun.test.js
